@@ -1,0 +1,44 @@
+# Build directories
+build*/
+out/
+cmake-build-*/
+
+# vcpkg (don't commit the whole package manager)
+vcpkg/
+!vcpkg.json
+!vcpkg-configuration.json
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# MSBuild / Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+*.suo
+*.user
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+ipch/
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.obj
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
